@@ -15,7 +15,7 @@ jobs:
         run: swift build --configuration debug
 
       - name: Upload executable artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: TestApp
           path: .build/debug/TestApp
